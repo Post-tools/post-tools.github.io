@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>オリウマ企画のツール置き場</title>
+<meta name="description" content="オリウマ企画の開催・参加に使えるツールをまとめたページです。出走管理、ダイス集計、3Dレース、戦績の記録ができます。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://post-tools.github.io/">
+<meta property="og:title" content="オリウマ企画のツール置き場">
+<meta property="og:description" content="出走管理、ダイス集計、3Dレース、戦績の記録に使える4つの無料ツール">
+<meta property="og:image" content="https://post-tools.github.io/images/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=Dela+Gothic+One&display=swap">
+<style>
+/* 色。帯の4色は、競馬の枠の色(赤・青・黄・緑)から取っている */
+:root{
+  --ink:#14261b;--paper:#fff;--turf:#1f6a34;--sky:#5b9ee0;
+  --red:#c8202a;--blue:#1f5fb0;--yellow:#f5c800;--green:#1f7a3a;
+  --head:"Dela Gothic One","Hiragino Kaku Gothic StdN","Yu Gothic",sans-serif;
+  --body:"BIZ UDPGothic","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.8}
+img{display:block;width:100%;height:auto}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+
+/* 扉絵 */
+.top{position:relative;background:var(--sky)}
+.top img{height:min(50vw,620px);object-fit:cover;object-position:100% 80%}
+.top .wrap{position:absolute;inset:0;padding-top:clamp(36px,6vw,84px)}
+h1{font-family:var(--head);font-weight:400;font-size:clamp(34px,5.4vw,68px);line-height:1.25;margin:0}
+h1 span{display:block}
+.top p{margin:18px 0 0;max-width:27em;font-weight:700}
+
+/* ツール1つぶん。名前の帯と画面の写真をつなげて置く */
+.tool{display:grid;grid-template-columns:84px minmax(0,1.35fr) minmax(0,1fr);margin-block:72px}
+.tool h2{margin:0;display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;white-space:nowrap;
+  font-family:var(--head);font-weight:400;font-size:27px;line-height:1;letter-spacing:.02em;background:var(--c);color:var(--t,#fff)}
+.tool h2 b{font-weight:400;text-combine-upright:all}
+.shot{display:block;border:3px solid var(--c);align-self:start}
+.tool h2+.shot{height:100%}
+.shot img{height:100%;object-fit:cover;object-position:0 0}
+.text{padding:4px 0 0 36px;align-self:center}
+.lead{font-size:clamp(21px,2.1vw,26px);font-weight:700;line-height:1.5;margin:0 0 12px;}
+.lead span,.top p span{display:inline-block}
+.text p{margin:0 0 20px;text-wrap:pretty}
+.text .lead{margin-bottom:12px}
+.open{display:inline-block;background:var(--ink);color:#fff;font-weight:700;text-decoration:none;padding:11px 20px}
+.open:hover{background:var(--turf)}
+
+footer{background:var(--turf);color:#fff;padding:44px 0 52px}
+footer .wrap{display:grid;grid-template-columns:1fr 1fr;gap:20px 56px}
+footer p{margin:0}
+footer .ask{font-weight:700;font-size:18px}
+footer .note{font-size:14px}
+footer a:focus-visible{outline-color:#fff}
+
+@media(max-width:1020px){
+  .wrap{width:calc(100% - 32px)}
+  .tool{grid-template-columns:44px minmax(0,1fr);margin-block:48px}
+  .tool h2{font-size:16px}
+  .text{grid-column:1/-1;padding:16px 0 0}
+  .text p{margin-bottom:16px}
+  footer .wrap{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+  .top img{height:auto;aspect-ratio:4/5;object-position:84% 100%}
+  .top .wrap{padding-top:30px}
+  .top p{font-size:15px;margin-top:12px}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <img src="images/hero.jpg" width="2000" height="1000" alt="3Dレース場で、ウマ娘たちが生け垣を跳び越えている場面">
+  <div class="wrap">
+    <h1><span>オリウマ企画の</span><span>ツール置き場</span></h1>
+    <p><span>出走の管理から戦績の記録まで、</span><span>4つのツールがあります。</span><span>無料で、開けばすぐ使えます。</span></p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="tool" style="--c:var(--red)">
+    <h2>キャンペーン管理ツール</h2>
+    <a class="shot" href="https://post-tools.github.io/orima-campaign-manager/" tabindex="-1" aria-hidden="true"><img src="images/campaign-manager.jpg" width="1200" height="750" alt=""></a>
+    <div class="text">
+      <p class="lead"><span>誰がどのレースに</span><span>出るかを管理する</span></p>
+      <p>掲示板の出走申請を貼り付けると、ターンごとの出走予定にまとまります。連続出走の回数や絆スキルも記録できます。</p>
+      <a class="open" href="https://post-tools.github.io/orima-campaign-manager/">キャンペーン管理ツールを開く</a>
+    </div>
+  </section>
+
+  <section class="tool" style="--c:var(--blue)">
+    <h2>ダイス集計ツール</h2>
+    <a class="shot" href="https://post-tools.github.io/dice-aggregator/" tabindex="-1" aria-hidden="true"><img src="images/dice-aggregator.jpg" width="1200" height="750" alt="" loading="lazy"></a>
+    <div class="text">
+      <p class="lead"><span>ダイスの結果を貼ると、</span><span>順位が出る</span></p>
+      <p>出目の合計と順位を計算して、掲示板にそのまま貼れる結果の文章を作ります。ダイスを振る前の投稿テンプレートも作れます。</p>
+      <a class="open" href="https://post-tools.github.io/dice-aggregator/">ダイス集計ツールを開く</a>
+    </div>
+  </section>
+
+  <section class="tool" style="--c:var(--yellow);--t:var(--ink)">
+    <h2><span><b>3D</b>レース場</span></h2>
+    <a class="shot" href="https://post-tools.github.io/ori-uma-race3d/" tabindex="-1" aria-hidden="true"><img src="images/race3d.jpg" width="1200" height="750" alt="" loading="lazy"></a>
+    <div class="text">
+      <p class="lead"><span>自分のウマ娘を</span><span>3Dのコースで走らせる</span></p>
+      <p>髪や服の色を決めて登録し、2〜18人でレースができます。ダイスの合計値を入れて、そのとおりの着順で走らせることもできます。</p>
+      <a class="open" href="https://post-tools.github.io/ori-uma-race3d/">3Dレース場を開く</a>
+    </div>
+  </section>
+
+  <section class="tool" style="--c:var(--green)">
+    <h2>戦績まとめツール</h2>
+    <a class="shot" href="https://post-tools.github.io/ori-uma-results/" tabindex="-1" aria-hidden="true"><img src="images/results.jpg" width="1200" height="750" alt="" loading="lazy"></a>
+    <div class="text">
+      <p class="lead"><span>誰が何着だったかを</span><span>記録して残す</span></p>
+      <p>レース結果を貼り付けてまとめて記録し、名前やレース名で探せます。掲示板用の文章やExcelのファイルにも書き出せます。</p>
+      <a class="open" href="https://post-tools.github.io/ori-uma-results/">戦績まとめツールを開く</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="ask">不具合の報告や要望は、<a href="https://post-tools.github.io/tool-contact/">お問い合わせ窓口</a>から匿名で送れます。</p>
+    <p class="note">4つのツールに入力した内容は、お使いのブラウザの中だけに保存されます。別の端末には引き継がれません。<br><br>本ツールは非公式・無償の創作支援ツールです（公式とは無関係です）。利用に伴うトラブルや損害について製作者は責任を負いません。</p>
+  </div>
+</footer>
+</body>
+</html>
