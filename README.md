@@ -8,8 +8,8 @@ https://post-tools.github.io/
 
 - [キャンペーン管理ツール](https://post-tools.github.io/orima-campaign-manager/):誰がどのレースに出るかを管理する
 - [ダイス集計ツール](https://post-tools.github.io/dice-aggregator/):ダイスの結果を貼ると、順位が出る
-- [3Dレース場](https://post-tools.github.io/ori-uma-race3d/):自分のウマ娘を3Dのコースで走らせる
 - [戦績まとめツール](https://post-tools.github.io/ori-uma-results/):誰が何着だったかを記録して残す
+- [3Dレース場](https://post-tools.github.io/ori-uma-race3d/):自分のウマ娘を3Dのコースで走らせる
 - [お問い合わせ窓口](https://post-tools.github.io/tool-contact/)
 
 ## ファイル
